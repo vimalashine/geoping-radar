@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Geo-Ping Radar</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            margin: 0;
+            background: #f8fafc;
+            color: #1e293b;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .hero {
+            background: white;
+            padding: 40px 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            max-width: 440px;
+            width: 90%;
+        }
+        h1 { margin-top: 0; color: #0f172a; }
+        p { color: #475569; line-height: 1.5; margin-bottom: 24px; }
+        .btn-group { display: flex; justify-content: center; gap: 12px; }
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .btn:hover { background: #1d4ed8; }
+        .btn-signup { background: #16a34a; }
+        .btn-signup:hover { background: #15803d; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>Geo-Ping Radar</h1>
+        <p>Set location-based reminders on the map and get alerted automatically when you arrive near your destination.</p>
+        <div class="btn-group">
+            <a href="{% url 'dashboard' %}" class="btn">Log In</a>
+            <a href="{% url 'register' %}" class="btn btn-signup">Sign Up</a>
+        </div>
+    </div>
+</body>
+</html>
