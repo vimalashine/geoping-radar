@@ -1,0 +1,1 @@
+web: gunicorn geoping_core.wsgi
